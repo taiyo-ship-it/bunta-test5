@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマホ分太 - 診断モード</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="status-waiting">
+        <header>
+            <h1>スマホ分太 (診断モード)</h1>
+            <button id="connectBtn">デバイスを検索</button>
+        </header>
+
+        <main>
+            <div id="logContainer">
+                <p class="log-title">動作ログ (ここを教えてください):</p>
+                <textarea id="statusLog" readonly>待機中...</textarea>
+            </div>
+
+            <div class="display-area">
+                <div id="weightDisplay">--.-- <span class="unit">kg</span></div>
+                <p class="debug-info">Raw: <span id="rawVal">0</span></p>
+            </div>
+
+            <div class="rank-area">
+                <div id="rankDisplay">--</div>
+            </div>
+            
+            <div class="settings-area">
+                <select id="calcMode">
+                    <option value="div20" selected>RENPHO (÷20)</option>
+                    <option value="div100">標準 (÷100)</option>
+                </select>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
